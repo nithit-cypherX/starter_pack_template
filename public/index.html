@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Task Tracker</title>
+
+  <!-- TODO: Link your CSS file here -->
+
+</head>
+<body>
+
+  <!-- ─────────────────────────────────────────────────────────────
+    HEADER SECTION
+    TODO: Create a <header> element with:
+      - A title (the app name)
+      - A subtitle
+      - A task count badge that shows how many tasks exist
+          Give it id="task-count" so JavaScript can update it
+  ──────────────────────────────────────────────────────────────── -->
+
+
+  <!-- ─────────────────────────────────────────────────────────────
+    MAIN CONTENT
+    This wraps both the form and the task list
+  ──────────────────────────────────────────────────────────────── -->
+  <main class="container">
+
+    <!-- ───────────────────────────────────────────────────────────
+      FORM SECTION
+      TODO: Build a <form> with id="task-form" that contains:
+
+        Field 1: title
+          - <input type="text"> with id="title"
+          - placeholder: "เช่น ทำโจทย์คณิต บท 5"
+          - required
+
+        Field 2: subject
+          - <input type="text"> with id="subject"
+          - placeholder: "เช่น คณิตศาสตร์"
+          - required
+
+        Field 3: deadline
+          - <input type="date"> with id="deadline"
+          - required
+
+        Field 4: priority
+          - <select> with id="priority"
+          - options: High, Medium (default), Low
+
+        Field 5: status
+          - <select> with id="status"
+          - options: To Do (default), In Progress, Done
+
+        Field 6: note
+          - <textarea> with id="note"
+          - placeholder: "หมายเหตุเพิ่มเติม (ถ้ามี)"
+
+        Buttons:
+          - A submit button with id="submit-btn" — text: "เพิ่มงาน"
+          - A cancel button with id="cancel-btn" — text: "ยกเลิก"
+            (this button should have the class "hidden" by default)
+    ──────────────────────────────────────────────────────────────── -->
+
+
+    <!-- ───────────────────────────────────────────────────────────
+      TASK LIST SECTION
+      TODO: Create a <section> that contains:
+        - A heading: "รายการงาน"
+        - A <div> with id="task-list"
+          (JavaScript will insert task cards inside this div)
+    ──────────────────────────────────────────────────────────────── -->
+
+
+  </main>
+
+
+  <!-- TODO: Link your JavaScript file here -->
+  <!-- IMPORTANT: This must be at the bottom of <body>, not inside <head>
+       Reason: the script needs the HTML elements above to exist before it runs -->
+
+</body>
+</html>

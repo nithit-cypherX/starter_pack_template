@@ -1,0 +1,130 @@
+/* ─────────────────────────────────────────────────────────────────
+   BASE STYLES — provided for you
+   These handle: reset, fonts, colors, and the page layout.
+   You do NOT need to change anything in this section.
+───────────────────────────────────────────────────────────────── */
+
+/* Reset: remove default margin and padding from everything */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base font and background for the whole page */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Center content and limit width to 800px */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+/* Utility class — add this class to hide any element */
+.hidden {
+  display: none;
+}
+
+
+/* ─────────────────────────────────────────────────────────────────
+   YOUR STYLES — write your CSS below this line
+   You need to style these sections:
+     1. Header
+     2. Form section (the card that wraps the form)
+     3. Form inputs, selects, textarea
+     4. Form buttons (submit + cancel)
+     5. Task list section
+     6. Task card
+     7. Badges (priority + status)
+     8. Card buttons (edit + delete)
+     9. Empty state (when there are no tasks)
+
+   Use the color #4f46e5 (indigo) as your main brand color.
+───────────────────────────────────────────────────────────────── */
+
+
+/* ── 1. Header ──────────────────────────────────────────────────
+   TODO: Style the header bar.
+   - Full-width background in your brand color
+   - White text
+   - The inner content should be centered and max 800px wide
+   - The title and task count badge should sit on opposite sides
+*/
+
+
+/* ── 2. Form section ────────────────────────────────────────────
+   TODO: Style the white card that wraps the form.
+   - White background
+   - Rounded corners
+   - A light border
+   - Some padding and bottom margin
+*/
+
+
+/* ── 3. Form inputs, selects, textarea ─────────────────────────
+   TODO: Style all form fields consistently.
+   - Labels should be small, uppercase, and muted in color
+   - Inputs should have a border, padding, and rounded corners
+   - Add a focus style (change the border color when clicked)
+   - Use flexbox to arrange fields in rows side by side
+*/
+
+
+/* ── 4. Form buttons ────────────────────────────────────────────
+   TODO: Style the submit and cancel buttons.
+   - Submit: filled with brand color, white text
+   - Cancel: white background, gray border, gray text
+   - Both should have rounded corners and a hover state
+*/
+
+
+/* ── 5. Task list section ───────────────────────────────────────
+   TODO: Style the section heading "รายการงาน"
+*/
+
+
+/* ── 6. Task card ───────────────────────────────────────────────
+   TODO: Style each task card.
+   - White background, rounded corners, light border
+   - Add a subtle hover effect (hint: use transition + box-shadow)
+   - Add the class .done for completed tasks — make them slightly faded
+     (hint: use opacity)
+*/
+
+
+/* ── 7. Badges ──────────────────────────────────────────────────
+   TODO: Style the priority and status badges.
+   - Small, rounded pill shape
+   - Bold uppercase text
+   - Different background/text colors per value:
+
+   Priority:
+     .badge-priority-high    → red tones   (#fee2e2 bg, #991b1b text)
+     .badge-priority-medium  → amber tones (#fef3c7 bg, #92400e text)
+     .badge-priority-low     → green tones (#d1fae5 bg, #065f46 text)
+
+   Status:
+     .badge-status-todo        → gray  (#f3f4f6 bg, #4b5563 text)
+     .badge-status-inprogress  → blue  (#dbeafe bg, #1e40af text)
+     .badge-status-done        → green (#d1fae5 bg, #065f46 text)
+*/
+
+
+/* ── 8. Card buttons (Edit + Delete) ────────────────────────────
+   TODO: Style the Edit and Delete buttons on each card.
+   - Both should be small, borderless-looking, with hover states
+   - Edit: neutral gray border, gray text
+   - Delete: light red border, red text
+*/
+
+
+/* ── 9. Empty state ─────────────────────────────────────────────
+   TODO: Style the message shown when no tasks exist.
+   - Centered text, muted color, generous padding
+*/

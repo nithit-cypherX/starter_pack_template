@@ -1,0 +1,12 @@
+{
+  "name": "study-task-tracker",
+  "version": "1.0.0",
+  "description": "A CRUD web app for managing study tasks — Buildfolio camp project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
